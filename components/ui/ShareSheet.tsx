@@ -13,7 +13,7 @@ export const ShareSheet: React.FC<ShareSheetProps> = ({ isOpen, onClose, onSelec
 
   return (
     <div className="fixed inset-0 z-[250] flex items-center justify-center bg-[var(--void)] bg-opacity-80 backdrop-blur-sm">
-      <div className="bg-[var(--void_alt)] border border-[var(--border)] p-8 rounded-lg flex flex-col items-center space-y-6 max-w-xs w-full">
+      <div className="bg-[var(--surface)] border border-[var(--border)] p-8 rounded-lg flex flex-col items-center space-y-6 max-w-xs w-full">
         <h3 className="font-bebas text-2xl tracking-[0.15em] text-[var(--bone)]">SHARE CREATION</h3>
         
         <div className="grid grid-cols-2 gap-4 w-full">
